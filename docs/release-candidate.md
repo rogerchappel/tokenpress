@@ -18,8 +18,8 @@ The branch records the local release-readiness gate results requested for this r
 
 ## Reviewer checklist
 
-- [ ] Confirm `npm view @rogerchappel/tokenpress version` still returns E404;
-      this collision-free identity is reserved in metadata but is not published.
+- [ ] Confirm the scoped package identity and public access metadata remain correct.
+- [ ] Keep npm publication gated on explicit human release approval; CI and draft PRs must not publish.
 - [ ] Confirm the unscoped `tokenpress` registry package is still unrelated and
       no documentation recommends installing it.
 - [ ] Confirm package metadata and repository links are correct.

@@ -1,7 +1,7 @@
 # tokenpress
 
 Status: factory-mvp-complete
-Decision: ship locally, hold npm publish for human release review
+Decision: npm publication is intended, but remains gated on explicit human release approval
 
 ## Scorecard
 
